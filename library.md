@@ -37,17 +37,26 @@ The standard, ISO or DIN, is chosen in the settings. It changes the designation 
 
 **Tools > Library to Download**, or the button under the library, lists the packages of [ctrl3CAD-library](https://github.com/ctrl3CAD/ctrl3CAD-library): robots, and motors and gearboxes with their makers' values. You download what you need; it then works without a network.
 
-- Search by a name, a maker or a value, and choose a category, a maker, what is on this computer or what has a newer version.
+Every product is shown with a **3D model** you can turn and zoom, a **drawing** with its main dimensions, and its values:
+
+| Product | Model | Drawing |
+| --- | --- | --- |
+| Motor, gearbox | a part made by the maker's dimension sheet, with the flange, centring, holes, shaft and key | from the side and from the shaft: lengths, flange, centring, bolt circle, holes, shaft, key |
+| Robot | an assembly with its links and joints | from the side with the space it reaches, and from above with its reach |
+
+Motors, gearboxes and the robots that come with the program are shown at once; other robots after you download them. The reach of a robot is measured to the middle of its wrist or to its flange, as its maker gives it; for Universal Robots it is the ball about the shoulder. Connectors, brakes and adapters are not drawn.
+
+- Search by a name, a type (`1FK7042`), a maker or a value, and choose a category, a maker, what is on this computer or what has a newer version.
 - Each package shows its values, its licence and where its values come from.
 - **Download**, **Update**, **Update All** and **Remove**. Every file is checked by its SHA-256, and a package comes whole or not at all. Assemblies keep a removed robot, for its files were copied beside them.
-- A robot goes straight into the open assembly with **Place in the Assembly**. Downloaded packages are also in the library panel under **Downloaded**.
+- **Place in the Assembly** puts the product straight into the open assembly, a robot with its joints; **Open the Model** opens it by itself. Downloaded packages are also in the library panel under **Downloaded**.
 - **Evaluate > Drive Sizing** chooses from the downloaded motors and gearboxes: the rated torque carries the load, the peak torque speeds it up. Without them it works with typical sizes.
 
 Check the values against the maker's current data sheet before you order.
 
 A company can keep a library of its own: a copy of the repository on a server or in a folder. Its address goes into the environment variable `CTRL3D_LIBRARY`.
 
-Over MCP: `library` lists, installs and removes packages from a folder with the library, `drive_sizing` sizes a drive with them.
+Over MCP: `library` lists, installs and removes packages from a folder with the library, `drive_sizing` sizes a drive with them, `library_product` saves a product's model and its drawing.
 
 ## Gears
 
