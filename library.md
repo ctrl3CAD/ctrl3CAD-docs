@@ -42,17 +42,18 @@ Every product is shown with a **3D model** you can turn and zoom, a **drawing** 
 | Product | Model | Drawing |
 | --- | --- | --- |
 | Motor with feet (B3) or a round flange (B5) | a part with its ribs, terminal box, feet or flange, shaft and key | from the side and from the shaft: length, height of the axis, the feet's or the flange's holes, shaft, terminal box |
+| Geared motor | a part with the housing of its gears on feet or behind a flange, the motor behind it, its terminal box at the side, shaft and key | from the side and from the shaft: length, the housing of the gears, the motor, the feet or the flange, shaft, terminal box |
 | Servo motor, gearbox | a part made by the maker's dimension sheet, with the flange, centring, holes, shaft and key | from the side and from the shaft: lengths, flange, centring, bolt circle, holes, shaft, key |
 | Aluminium profile | a piece of the length you choose | its section with the outside, the slot and the module, and the maker's values |
 | Robot | an assembly with its links and joints | from the side with the space it reaches, and from above with its reach |
 
-Motors, gearboxes, profiles and the robots that come with the program are shown at once; other robots after you download them. The reach of a robot is measured to the middle of its wrist or to its flange, as its maker gives it; for Universal Robots it is the ball about the shoulder. Connectors, brakes and adapters are not drawn.
+Motors, gearboxes, profiles and the robots that come with the program are shown at once; other robots after you download them. The reach of a robot is measured to the middle of its wrist or to its flange, as its maker gives it; for Universal Robots it is the ball about the shoulder. Connectors, brakes and adapters are not drawn, except where the package has the maker's own model: that one is shown as the maker drew it, with its connectors, and its STEP file is laid beside the part.
 
 - Search by a name, a type (`1FK7042`), a maker or a value, and choose a category, a maker, what is on this computer or what has a newer version.
 - Each package shows its values, its licence and where its values come from.
 - **Download**, **Update**, **Update All** and **Remove**. Every file is checked by its SHA-256, and a package comes whole or not at all. Assemblies keep a removed robot, for its files were copied beside them.
 - **Place in the Assembly** puts the product straight into the open assembly, a robot with its joints; **Open the Model** opens it by itself. Downloaded packages are also in the library panel under **Downloaded**.
-- **Evaluate > Drive Sizing** chooses from the downloaded motors and gearboxes: the rated torque carries the load, the peak torque speeds it up. Without them it works with typical sizes.
+- **Evaluate > Drive Sizing** chooses from the downloaded motors and gearboxes: the rated torque carries the load, the peak torque speeds it up. A geared motor is taken by the torque and the speed at its output, with its own ratio and no further gearbox. Without them it works with typical sizes.
 
 **Aluminium profiles.** 65 profiles with T-slots: item lines 5, 6 and 8, Bosch Rexroth with slots 6, 8 and 10, MiniTec 30 and 45, OpenBuilds V-Slot. The outside, the slot, the area, the second moments and the mass are the makers'. They do not publish every wall of the inside, so the inside is drawn to give their values: mostly within 3 %, at worst 11 % of a second moment. The program calculates with the maker's numbers. Do not use the drawn section to check whether a nut or a connector fits. Downloaded profiles are used in two places on the **Weldments** tab: [Structural Member and Aluminium Frame](steel.md#aluminium-frames).
 
