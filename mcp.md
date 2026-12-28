@@ -18,7 +18,7 @@ The server lists all its tools with their parameters. The main ones:
 | [Assemblies](assemblies.md) | `new_assembly`, `add_component`, `set_component`, `remove_component`, `add_mate`, `remove_mate`, `collisions`, `clashes` |
 | Exchange | `import_step`, `import_step_assembly`, `import_freecad`, `export_step`, `export_stl`, `export_ifc`, `export_nc` |
 | [Sheet metal](sheet-metal.md) | `base_flange`, `sheet_from_body`, `edge_flange`, `sketched_bend`, `form`, `flat_pattern`, `export_flat_pattern`, `nest_parts` |
-| [Steel](steel.md) | `structural_member`, `end_cap`, `gusset`, `cut_list`, `weldment_assembly`, `section_properties`, `steel_check`, `steel_hall` and the joint checks |
+| [Steel](steel.md) | `structural_member`, `profile_list`, `profile_frame`, `end_cap`, `gusset`, `cut_list`, `weldment_assembly`, `section_properties`, `steel_check`, `steel_hall` and the joint checks |
 | [Library](library.md) | `toolbox_list`, `toolbox_part`, `gear`, `gear_table`, `linear_axis`, `linear_check`, `library`, `library_product`, `drive_sizing` |
 | [Plant](plant.md) | `piping_list`, `piping_part`, `route_fields`, `pipe_route`, `pipe_rack`, `cable_schedule`, `layout_drawing`, `hydraulic_schematic`, `panel_layout`, `panel_drawing` and the checks of routes |
 | [Drawings](drawings.md) | `new_drawing`, `add_drawing_view`, `add_section_view`, `add_dimension`, `add_note`, `set_sheet`, `export_drawing` and others |

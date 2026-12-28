@@ -18,6 +18,25 @@ The **Weldments** tab makes welded frames out of bar stock.
 
 Over MCP: `structural_member`, `end_cap`, `gusset`, `cut_list`, `weldment_assembly`.
 
+## Aluminium frames
+
+Frames of slotted aluminium profiles by item, Bosch Rexroth, MiniTec and OpenBuilds. The profiles come from **Tools > Library to Download**, category Profiles.
+
+**Aluminium Frame**, in an assembly, puts a frame together at once:
+
+- Choose the maker, the profile of the posts and that of the beams, and the outside width, depth and height. The list offers beams whose slots go with the posts.
+- Beams go round at the top, near the floor and at any height between. **Cross bars** run from front to back. Oblong beams stand on edge, where they carry most; they can also lie flat.
+- Every corner gets brackets with screws and T-nuts; levelling feet and end caps are optional.
+- The window shows the mass, the cut list, how many bars to buy, and how far the weakest beam sags under the load on a level. A sag over 1/300 of its length gets a warning.
+
+The posts run the whole height and the beams stand between them, flush outside. The same name again replaces the frame, and its numbers are kept in the assembly.
+
+The sag is worked out for a beam that can turn at its ends, with the maker's second moment and E = 70 000 N/mm². The load on a level is shared by two beams, or by the cross bars. Brackets, joints, tipping and swaying are not checked. Brackets, T-nuts, feet and caps are drawn in a general form; order the maker's own and check their load.
+
+**Structural Member** has the same profiles, for frames of any shape: choose **Aluminium profile with T-slots** and draw the lines as a sketch. The cut list then gives the maker's mass, and no welds.
+
+Over MCP: `profile_list`, `profile_frame`, and `structural_member` with `catalogue`.
+
 Limits: the welds are counted from where the pieces touch; preparation of the edges, weld symbols on the drawing and the strength of the welds are not derived from them (the Joint Check does the latter for one weld). The assembly is made from the frame as it is now and does not follow later changes of it. An angle or a channel is fitted along its outside box, not along its open side, except a bar that fits between the flanges.
 
 ## Sections
@@ -83,6 +102,6 @@ The window shows what to keep in mind, and the same text is in the file: the own
 
 Checked: the bars and loads give the same reactions and moves in a plane calculation as the report. How much of the file a program takes in differs from one to the next: compare the sums of the load cases.
 
-![A hall as a 3D model](images/hall.jpg)
-
 ![A welded frame](images/weld.jpg)
+
+![A hall as a 3D model](images/hall.jpg)

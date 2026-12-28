@@ -30,7 +30,7 @@ A free component can be dragged by the mouse; it keeps its mates and takes along
 
 ## Interference
 
-**Evaluate > Interference** lists every pair of components that run into each other and shows them in red. It works on the triangles the assembly is shown with; faces that only touch and cylinders that fit into each other do not count, so a very shallow overlap (about 0.15 % of the size of the parts) does not either. **Clashes** checks a plant: routes, ducts, trays, platforms and equipment that overlap or lack their clearance, measured between surfaces.
+**Evaluate > Interference** lists every pair of components that run into each other and shows them in red. It works on the triangles the assembly is shown with; faces that only touch and cylinders that fit into each other do not count. Between flat faces an overlap deeper than about 0.04 mm is found, whatever the size of the parts; round faces may go into each other as far as their triangles are off the true surface. A part wholly inside another one counts too. **Clashes** checks a plant: routes, ducts, trays, platforms and equipment that overlap or lack their clearance, measured between surfaces.
 
 ## STEP
 
