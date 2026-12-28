@@ -47,7 +47,7 @@ Every product is shown with a **3D model** you can turn and zoom, a **drawing** 
 | Aluminium profile | a piece of the length you choose | its section with the outside, the slot and the module, and the maker's values |
 | Robot | an assembly with its links and joints | from the side with the space it reaches, and from above with its reach |
 
-Motors, gearboxes, profiles and the robots that come with the program are shown at once; other robots after you download them. The reach of a robot is measured to the middle of its wrist or to its flange, as its maker gives it; for Universal Robots it is the ball about the shoulder. Connectors, brakes and adapters are not drawn, except where the package has the maker's own model: that one is shown as the maker drew it, with its connectors, and its STEP file is laid beside the part.
+Motors, gearboxes, profiles and the robots that come with the program are shown at once; other robots after you download them. The reach of a robot is measured to the middle of its wrist or to its flange, as its maker gives it; for Universal Robots it is the ball about the shoulder. Connectors, brakes and adapters are not drawn, except where the package has the maker's own model: that one is shown as the maker drew it, with its connectors, and its STEP file is laid beside the part. **3D model** in the values says which it is, *original* or *generated*; the part keeps it in its property *3D model*. **With original 3D models** in the list on the right shows only packages that have some.
 
 - Search by a name, a type (`1FK7042`), a maker or a value, and choose a category, a maker, what is on this computer or what has a newer version.
 - Each package shows its values, its licence and where its values come from.
