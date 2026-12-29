@@ -11,6 +11,7 @@
 | [Drawings](drawings.md) | Views, sections, dimensions, tolerances, parts lists, export |
 | [Sheet metal](sheet-metal.md) | Flanges, hems, forms, bends, flat patterns, nesting |
 | [Steel](steel.md) | Weldments, steel halls, joint checks, NC files, IFC |
+| [Machine elements](machines.md) | Shafts, bearings, joints, springs, cylinders, conveyors, fences, tolerance chains, strength of a part |
 | [Library](library.md) | Standard parts, gears, and the library to download |
 | [Plant](plant.md) | Pipes, ducts, cable trays, hydraulics, electrical panels |
 | [Motion](motion.md) | Joints, drives, sensors, G-code, virtual commissioning |
