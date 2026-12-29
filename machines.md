@@ -58,4 +58,4 @@ What to know:
 
 ## Over MCP
 
-`shaft`, `bearing_life`, `key_joint`, `press_fit`, `spline_joint`, `clamping_element`, `coupling`, `preloaded_bolt`, `o_ring_groove`, `compression_spring`, `disc_springs`, `gas_spring_lid`, `shock_absorber`, `pneumatic_cylinder`, `gripping`, `conveyor`, `machine_fence`, `safety_distance`, `tolerance_chain`, `stress_analysis`. Each answers with its checks; `design` finds the size, `model_folder` writes the model, `report` the PDF.
+`shaft`, `bearing_life`, `key_joint`, `press_fit`, `spline_joint`, `clamping_element`, `coupling`, `preloaded_bolt`, `o_ring_groove`, `compression_spring`, `disc_springs`, `gas_spring_lid`, `shock_absorber`, `pneumatic_cylinder`, `gripping`, `conveyor_design`, `machine_fence`, `safety_distance`, `tolerance_chain`, `stress_analysis`. Each answers with its checks; `design` finds the size, `model_folder` writes the model, `report` the PDF.
