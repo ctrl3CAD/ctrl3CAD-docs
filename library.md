@@ -71,6 +71,32 @@ Over MCP: `library` lists, installs and removes packages from a folder with the 
 - The body gets a keyway (DIN 6885), splines (ISO 14, DIN 5480), flats, a square or hexagon, hubs, a set screw, chamfers and lightening holes.
 - Gears in mesh come as an assembly that turns. DXF for cutting; the gear table goes on the drawing in one click. Over MCP: `gear`, `gear_table`.
 
+## Chains, belts and cable carriers
+
+**Features > Chains and Belts**, also under Motion and under *Chains and belts* in the library, designs a whole drive and shows it before you place it.
+
+![Roller chain, belts, conveyor chain and lifting chain](images/chains.jpg)
+
+| Page | Sizes | What is worked out |
+|---|---|---|
+| Roller chain | ISO 606, series A and B, up to three strands | power by speed and teeth, exact centre distance, pull, safety, pressure in the joints, life, lubrication |
+| Timing belt | T, AT, HTD, GT and the inch sizes | teeth in mesh, power for the width, tension at rest, load on the shafts |
+| V-belt | SPZ to SPC (DIN 7753), Z to E (DIN 2215) | number of belts, life, tension at rest |
+| Conveyor chain | ISO 1977, 20 to 900 kN, rollers B, S, P, F, attachments K1 and K2 | pull, safety, torque and power at the shaft |
+| Lifting chain | leaf chains ISO 4347, LH and LL, over a sheave; Gall chains DIN 8150, GK-15 to GK-120, over a sprocket | safety against breaking |
+| Cable carrier | C10 to C80 | size by the cables, links by the stroke, the room it takes, the free span |
+
+- **Wheels.** Sprockets have the tooth form of ISO 606. Pulleys and sprockets take a hub, a bore H7 with a keyway, a taper bush, a set screw and lightening holes. Each one is a part whose teeth and sizes can be changed in its properties; its drawing comes with a section, the dimensions and a data table, and its outline as DXF.
+- **More wheels.** Tensioners and idlers can stand anywhere, inside or on the back. One wheel gives way until the chain or belt closes.
+- **In an assembly.** Create a new one, insert it into the open one, or select wheels that already stand there and lead the chain round them. Every link follows when the driving wheel turns, by hand, in a motion or behind a motor. One light body can stand in for the links.
+- **Cable carrier on an axis.** Choose a sliding joint; the carrier takes its travel as the stroke and rolls with it.
+
+![A cable carrier on an axis](images/cable-carrier.jpg)
+
+Over MCP: `chain`, `belt`, `lift_chain`, `cable_carrier`.
+
+**Check with the maker before ordering.** The power of roller chains follows the usual formulas and agrees with published tables. Values of timing belts are fitted to makers' tables or estimated, the life of V-belts is scaled for the narrow sizes, conveyor chains are partly from the 1971 standard, and the free spans of cable carriers are for guidance. The sizes of Gall chains are compared across three makers' catalogues. For their sprockets we have no standard at hand: they take the seat of ISO 606 for the pin, with low teeth.
+
 ## Where the sizes come from
 
 Compared with public tables and catalogues: ISO 4762, 4017, 4032, 4035, 7040, 7089, 7380 and 10642, DIN 912, 933, 934, 985, 7991, 127 B, 471, 472 and 6885, bearings 60 and 62 with their balls, UCF and UCFL, UCP and UCT 204 to 210, and the areas of the steel sections.
