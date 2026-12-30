@@ -18,7 +18,17 @@ The **Library** panel on the right makes standard parts to size, each with a pic
 | Washers: plain, large, spring | 7089, 7093 | 125, 9021, 127 |
 | Dowel pin, parallel key | 2338, 773 | 7, 6885 |
 | Retaining rings for shafts and bores | – | 471, 472 |
-| Ball bearings of the series 60 and 62 | 15 | 625 |
+| Ball bearings of the series 60, 62 and 63 | 15 | 625 |
+| Angular contact, self-aligning, cylindrical, spherical bearings | 15 | 628, 630, 5412, 635 |
+| Tapered, thrust and needle bearings | 355, 104, 3245 | – |
+| Shaft nuts KM, tab washers MB, set collars, clamping elements, bellows couplings | – | 981, 5406, 705 |
+| Shaft seals, O-rings | 6194, 3601 | 3760, – |
+| Disc springs; compression, tension and gas springs, shock absorbers | – | 2093 |
+| Pneumatic cylinders with feet, clevises and rod ends (8139, 8140), grippers, suction cups | 15552, 21287, 6432 | – |
+| Spring, taper and split pins | 8752, 2339, 1234 | 1481, 1, 94 |
+| Index plungers, toggle clamps, clamping levers | – | – |
+| Eye bolts and nuts, grease nipples, star knobs, handwheels | – | 580, 582, 71412, 6336, 950 |
+| Handles, hinges, levelling feet, castors, rubber buffers | – | – |
 | Insert bearings UC, units UCP, UCF, UCFL, UCT (204 to 210) | – | – |
 | Steel sections | see [Steel](steel.md) | |
 | Pipes, fittings, flanges, valves | see [Plant](plant.md) | |
@@ -43,6 +53,7 @@ Every product is shown with a **3D model** you can turn and zoom, a **drawing** 
 | --- | --- | --- |
 | Motor with feet (B3) or a round flange (B5) | a part with its ribs, terminal box, feet or flange, shaft and key | from the side and from the shaft: length, height of the axis, the feet's or the flange's holes, shaft, terminal box |
 | Geared motor | a part with the housing of its gears on feet or behind a flange, the motor behind it, its terminal box at the side, shaft and key | from the side and from the shaft: length, the housing of the gears, the motor, the feet or the flange, shaft, terminal box |
+| Geared motor with parallel shafts, bevel or worm gears | a part with its housing, the motor beside the output or square to it, a solid or a hollow shaft with its keyway, a flange, feet under it or at its sides, threads in its side or the eye that holds it; also with a shrink disc and with further gears between it and the motor | along the output and from the side: the housing, where the motor stands, the shaft, the flange, the feet or the eye; bore, key and threads in a note |
 | Servo motor, gearbox | a part made by the maker's dimension sheet, with the flange, centring, holes, shaft and key | from the side and from the shaft: lengths, flange, centring, bolt circle, holes, shaft, key |
 | Aluminium profile | a piece of the length you choose | its section with the outside, the slot and the module, and the maker's values |
 | Robot | an assembly with its links and joints | from the side with the space it reaches, and from above with its reach |
