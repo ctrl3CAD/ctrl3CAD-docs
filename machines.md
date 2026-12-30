@@ -10,7 +10,7 @@ Everything here is on the **Machine** tab. A window shows the list of what can b
 | --- | --- |
 | **Shaft** | A stepped shaft on two bearings with forces, torque, masses and key seats: reactions, bending, stresses, fatigue and yield safety by DIN 743, deflection, slope, critical speed, the bearings' life. The model comes with a workshop drawing |
 | **Bearing Life** | Rolling bearings by ISO 281 and ISO 76, with reliability, lubrication and cleanness |
-| **Shaft and Hub** | Parallel keys (DIN 6892), press fits (DIN 7190), splines (ISO 14), clamping elements, jaw and bellows couplings, grooves for O-rings (ISO 3601) |
+| **Shaft and Hub** | Parallel keys (DIN 6892), press fits (DIN 7190), splines (ISO 14), clamping elements, jaw, bellows and disc couplings, grooves for O-rings (ISO 3601) |
 | **Preloaded Bolt** | One bolt by VDI 2230: tightening torque, preload, settling, stress at work and alternating, pressure under the head, slipping |
 | **Springs** | Compression springs (EN 13906), disc springs (EN 16984), gas springs of a lid, shock absorbers |
 | **Pneumatics** | Cylinders (ISO 15552, 21287, 6432) by force, buckling, time and energy at the end, the air they use, valve and tube; grippers and suction cups |
@@ -28,7 +28,9 @@ Give the length, width, load, speed and slope. The program works out the pull an
 
 The geared motor is a right-angle one with a hollow shaft. It is chosen among the makers' motors installed from **Tools > Library to Download**; without one the conveyor is worked out and modelled without its motor.
 
-Guards for the points where a belt, chain or roller draws in are not part of the model.
+![Guards on a belt, a roller and a chain conveyor](images/conveyor-guards.jpg)
+
+**With guards** adds what covers the points that draw in: the underside, a guard over each end of a belt or chain conveyor, an angle over the poly-V belts of the rollers. What the load itself may draw in between it and a frame, and the end of the drive shaft, has to be looked at on the machine.
 
 ## Cylinders that move
 
@@ -49,12 +51,15 @@ The picture shows the stress (von Mises) or the movement, enlarged by the slider
 
 **Work Out the Frequencies** finds the natural frequencies and shows how the part swings at each.
 
+**Work Out the Buckling** tells besides the stresses how many times these loads the part carries before it gives way sideways, with the picture of how. The number is that of a straight part loaded in its middle; a real one is never quite that, so want at least 3.
+
+![A column buckling](images/buckling.jpg)
+
 What to know:
 
 - It is a linear calculation: small movements, below the yield point, one material.
 - The body is filled with a grid of small bricks. A wall should be at least two or three of them thick; for thin sheet take the finer settings.
 - In sharp inner corners and at the edges of held faces the stress grows without end as the grid gets finer. Judge it a little beside them, or draw the fillet that is really there.
-- Buckling is not checked.
 
 ## Over MCP
 
