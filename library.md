@@ -21,7 +21,7 @@ The **Library** panel on the right makes standard parts to size, each with a pic
 | Ball bearings of the series 60, 62 and 63 | 15 | 625 |
 | Angular contact, self-aligning, cylindrical, spherical bearings | 15 | 628, 630, 5412, 635 |
 | Tapered, thrust and needle bearings | 355, 104, 3245 | – |
-| Shaft nuts KM, tab washers MB, set collars, clamping elements, bellows couplings | – | 981, 5406, 705 |
+| Shaft nuts KM, tab washers MB, set collars, clamping elements, bellows and disc couplings | – | 981, 5406, 705 |
 | Shaft seals, O-rings | 6194, 3601 | 3760, – |
 | Disc springs; compression, tension and gas springs, shock absorbers | – | 2093 |
 | Pneumatic cylinders with feet, clevises and rod ends (8139, 8140), grippers, suction cups | 15552, 21287, 6432 | – |
